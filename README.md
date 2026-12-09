@@ -36,6 +36,13 @@ What this script does is :
   - Cloning this repo in HOME/.dotfiles
   - Link all dotfiles from this repo in the HOME folder
 
+Password store
+--------------
+
+Run `p` to select a password-store entry with fzf, then choose `copy`, `show`,
+`edit`, or `cancel`. Copy uses `pass show --clip`; Escape cancels either menu.
+The store defaults to `~/.password-store` and respects `PASSWORD_STORE_DIR`.
+
 License
 -------
 
